@@ -27,9 +27,9 @@
 </p>
 
 <p align="center">
-
-[![技術者倫理|遵守済み](https://gijutsusharin.li/badge.svg)](https://gijutsusharin.li)
-
+  <a href="https://gijutsusharin.li">
+    <img src="https://gijutsusharin.li/badge.svg" alt="技術者倫理|遵守済み">
+  </a>
 </p>
 
 ---
