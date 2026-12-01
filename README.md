@@ -17,7 +17,8 @@
 <p align="center">
   <a href="https://github.com/ya-hari"><img src="https://img.shields.io/badge/GitHub-ibuki--hum4-0a0a0a?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://ya-hari.skyia.jp"><img src="https://img.shields.io/badge/Portfolio-ya--hari.skyia.jp-E8452C?style=flat-square&logo=vercel&logoColor=white&labelColor=0a0a0a" alt="Portfolio" /></a>
-  <a href="https://github.com/Senrijs/Senri"><img src="https://img.shields.io/badge/Building-Senri-E8452C?style=flat-square&labelColor=0a0a0a" alt="Building Senri" /></a>
+  <a href="https://github.com/Senrijs/Senri"><img src="https://img.shields.io/badge/Building-Senri-E8452C?style=flat-square&labelColor=0a0a0a" alt="Building Senri" />
+  <a href="https://github.com/Ya-hari/KinaMoci"><img src="https://img.shields.io/badge/Building-KinaMoci-E8452C?style=flat-square&labelColor=0a0a0a" alt="Building KinaMoci" /></a>
 </p>
 
 <p align="center">
